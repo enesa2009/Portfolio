@@ -276,3 +276,85 @@ export const DATALENS_DATASETS = [
     ],
   },
 ];
+
+
+export type ExperienceCategory =
+  | 'All'
+  | 'Programmes'
+  | 'Hackathons'
+  | 'Leadership';
+
+export type ExperienceItem = {
+  id: string;
+  number: string;
+  organisation: string;
+  role: string;
+  category: Exclude<ExperienceCategory, 'All'>;
+  format: string;
+  summary: string;
+  highlights: string[];
+};
+
+export const EXPERIENCES: ExperienceItem[] = [
+  {
+    id: 'google-ai-connect',
+    number: '01',
+    organisation: 'Google AI Connect',
+    role: 'Selected Mentee',
+    category: 'Programmes',
+    format: 'Programme',
+    summary:
+      'Participated in a technology and AI programme, exploring real-world applications of artificial intelligence and working with industry mentors.',
+    highlights: [
+      'Explored AI applications and emerging technologies',
+      'Worked on collaborative technology projects',
+      'Engaged with industry professionals',
+    ],
+  },
+  {
+    id: 'gsk-connectwell',
+    number: '02',
+    organisation: 'GSK ConnectWell',
+    role: 'Hackathon Participant',
+    category: 'Hackathons',
+    format: 'Hackathon',
+    summary:
+      'Collaborated on a youth wellbeing-focused technology project, exploring how data and digital solutions could support young people.',
+    highlights: [
+      'Contributed to a team-based project',
+      'Explored youth wellbeing challenges',
+      'Developed and presented ideas',
+    ],
+  },
+  {
+    id: 'ai-engineering',
+    number: '03',
+    organisation: 'AI & Engineering Society',
+    role: 'President',
+    category: 'Leadership',
+    format: 'School',
+    summary:
+      'Lead a student society exploring artificial intelligence, engineering and emerging technologies.',
+    highlights: [
+      'Organise sessions and activities',
+      'Encourage student participation',
+      'Explore practical technology projects',
+    ],
+  },
+  {
+    id: 'working-options',
+    number: '04',
+    organisation: 'Working Options',
+    role: 'Programme Participant',
+    category: 'Programmes',
+    format: 'Industry experience',
+    summary:
+      'Took part in technology-focused activities and workshops, gaining exposure to careers and applications in the technology sector.',
+    highlights: [
+      'Developed understanding of technology careers',
+      'Participated in practical workshops',
+      'Engaged with industry speakers',
+    ],
+  },
+];
+
