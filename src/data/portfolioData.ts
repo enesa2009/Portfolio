@@ -27,6 +27,8 @@ export const SKILL_GROUPS = [
   },
 ];
 
+// STUDIO SECTION
+
 export type StudioService = {
   id: string;
   number: string;
@@ -42,39 +44,24 @@ export const STUDIO_SERVICES: StudioService[] = [
     number: '01',
     spanWide: false,
     title: 'Web Development',
-    description:
-      'Building responsive websites and digital experiences with modern web technologies.',
-    deliverables: [
-      'Responsive layouts',
-      'Interactive components',
-      'Frontend development',
-    ],
+    description: 'Building responsive websites and digital experiences with modern web technologies.',
+    deliverables: ['Responsive layouts', 'Interactive components', 'Frontend development'],
   },
   {
     id: 'application-development',
     number: '02',
     spanWide: false,
     title: 'Application Development',
-    description:
-      'Creating practical applications that solve problems through thoughtful design and programming.',
-    deliverables: [
-      'Python applications',
-      'Database integration',
-      'User-focused features',
-    ],
+    description: 'Creating practical applications that solve problems through thoughtful design and programming.',
+    deliverables: ['Python applications', 'Database integration', 'User-focused features'],
   },
   {
     id: 'data-ai',
     number: '03',
     spanWide: true,
     title: 'Data & AI Projects',
-    description:
-      'Exploring how data, automation and artificial intelligence can be used to develop useful solutions.',
-    deliverables: [
-      'Data analysis',
-      'AI prototypes',
-      'Problem-solving tools',
-    ],
+    description: 'Exploring how data, automation and artificial intelligence can be used to develop useful solutions.',
+    deliverables: ['Data analysis', 'AI prototypes', 'Problem-solving tools'],
   },
 ];
 
@@ -83,22 +70,19 @@ export const STUDIO_PROCESS = [
     number: '01',
     timeframe: 'Step 1',
     title: 'Understand',
-    description:
-      'Start by understanding the problem, the intended audience and what the project needs to achieve.',
+    description: 'Start by understanding the problem, the intended audience and what the project needs to achieve.',
   },
   {
     number: '02',
     timeframe: 'Step 2',
     title: 'Design & Build',
-    description:
-      'Plan the approach, develop the core features and turn the idea into a working prototype.',
+    description: 'Plan the approach, develop the core features and turn the idea into a working prototype.',
   },
   {
     number: '03',
     timeframe: 'Step 3',
     title: 'Test & Refine',
-    description:
-      'Review the result, test functionality and make improvements based on feedback.',
+    description: 'Review the result, test functionality and make improvements based on feedback.',
   },
 ];
 
@@ -107,22 +91,19 @@ export const STUDIO_PROOF = [
     id: 'focusflow',
     label: 'Personal project',
     title: 'FocusFlow',
-    summary:
-      'A Python and Flask revision platform designed to help students organise tasks, notes and revision.',
+    summary: 'A Python and Flask revision platform designed to help students organise tasks, notes and revision.',
   },
   {
     id: 'google-ai',
     label: 'AI experience',
     title: 'Google AI Connect',
-    summary:
-      'Explored practical applications of artificial intelligence through collaborative projects and workshops.',
+    summary: 'Explored practical applications of artificial intelligence through collaborative projects and workshops.',
   },
   {
     id: 'gsk',
     label: 'Hackathon',
     title: 'GSK ConnectWell',
-    summary:
-      'Collaborated on a youth wellbeing-focused project, exploring how technology and data could support users.',
+    summary: 'Collaborated on a youth wellbeing-focused project, exploring how technology and data could support users.',
   },
 ];
 
@@ -135,18 +116,14 @@ export const EDUCATION_ITEMS = [
     period: 'Sixth Form',
     qualification: 'A-levels',
     highlight: 'Predicted AAB',
-    details: [
-      'Computer Science (OCR)',
-      'Mathematics (Edexcel)',
-      'Physics (OCR)',
-    ],
+    details: ['Computer Science (OCR)', 'Mathematics (Edexcel)', 'Physics (OCR)'],
   },
   {
     id: 'gcse',
     institution: 'The UCL Academy',
     period: 'Secondary Education',
     qualification: 'GCSEs',
-    highlight: '10 GCSEs · Average Grade 7',
+    highlight: '10 GCSEs',
     details: [
       'Developed foundations across mathematics, sciences and humanities.',
       'Built an interest in problem-solving, technology and analytical thinking.',
@@ -159,22 +136,19 @@ export const CREDENTIALS = [
     id: 'senior-maths-challenge',
     issuer: 'UK Mathematics Trust',
     title: 'Senior Mathematical Challenge — Silver Award',
-    detail:
-      'Recognised for mathematical problem-solving and logical reasoning.',
+    detail: 'Recognised for mathematical problem-solving and logical reasoning.',
   },
   {
     id: 'ai-engineering-society',
     issuer: 'The UCL Academy',
     title: 'AI & Engineering Society President',
-    detail:
-      'Lead and organise a student society exploring artificial intelligence, engineering and technology.',
+    detail: 'Lead and organise a student society exploring artificial intelligence, engineering and technology.',
   },
   {
     id: 'student-leadership',
     issuer: 'The UCL Academy',
     title: 'Head Student',
-    detail:
-      'Represent students and contribute to school events, communication and leadership activities.',
+    detail: 'Represent students and contribute to school events, communication and leadership activities.',
   },
 ];
 
@@ -223,8 +197,7 @@ export const FOCUSFLOW_CARDS = [
   {
     subject: 'Computer Science',
     prompt: 'What is the purpose of a base case in recursion?',
-    answer:
-      'It provides a stopping condition that prevents recursive calls from continuing indefinitely.',
+    answer: 'It provides a stopping condition that prevents recursive calls from continuing indefinitely.',
   },
   {
     subject: 'Mathematics',
@@ -246,8 +219,7 @@ export const DATALENS_DATASETS = [
     unit: '',
     metricLabel: 'Revenue',
     sampleQuestion: 'How does revenue change across the sample period?',
-    sampleAnswer:
-      'The sample shows an overall upward trend across the selected periods.',
+    sampleAnswer: 'The sample shows an overall upward trend across the selected periods.',
     rows: [
       { label: 'Jan', value: 42, secondary: 32 },
       { label: 'Feb', value: 55, secondary: 39 },
@@ -264,8 +236,7 @@ export const DATALENS_DATASETS = [
     unit: '%',
     metricLabel: 'Engagement',
     sampleQuestion: 'Which period has the highest engagement?',
-    sampleAnswer:
-      'The sample data shows engagement increasing towards the end of the period.',
+    sampleAnswer: 'The sample data shows engagement increasing towards the end of the period.',
     rows: [
       { label: 'Mon', value: 52, secondary: 44 },
       { label: 'Tue', value: 61, secondary: 48 },
@@ -277,6 +248,7 @@ export const DATALENS_DATASETS = [
   },
 ];
 
+// EXPERIENCE SECTION
 
 export type ExperienceCategory =
   | 'All'
@@ -303,8 +275,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Selected Mentee',
     category: 'Programmes',
     format: 'Programme',
-    summary:
-      'Participated in a technology and AI programme, exploring real-world applications of artificial intelligence and working with industry mentors.',
+    summary: 'Participated in a technology and AI programme, exploring real-world applications of artificial intelligence and working with industry mentors.',
     highlights: [
       'Explored AI applications and emerging technologies',
       'Worked on collaborative technology projects',
@@ -318,8 +289,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Hackathon Participant',
     category: 'Hackathons',
     format: 'Hackathon',
-    summary:
-      'Collaborated on a youth wellbeing-focused technology project, exploring how data and digital solutions could support young people.',
+    summary: 'Collaborated on a youth wellbeing-focused technology project, exploring how data and digital solutions could support young people.',
     highlights: [
       'Contributed to a team-based project',
       'Explored youth wellbeing challenges',
@@ -333,8 +303,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'President',
     category: 'Leadership',
     format: 'School',
-    summary:
-      'Lead a student society exploring artificial intelligence, engineering and emerging technologies.',
+    summary: 'Lead a student society exploring artificial intelligence, engineering and emerging technologies.',
     highlights: [
       'Organise sessions and activities',
       'Encourage student participation',
@@ -348,8 +317,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Programme Participant',
     category: 'Programmes',
     format: 'Industry experience',
-    summary:
-      'Took part in technology-focused activities and workshops, gaining exposure to careers and applications in the technology sector.',
+    summary: 'Took part in technology-focused activities and workshops, gaining exposure to careers and applications in the technology sector.',
     highlights: [
       'Developed understanding of technology careers',
       'Participated in practical workshops',
@@ -357,4 +325,3 @@ export const EXPERIENCES: ExperienceItem[] = [
     ],
   },
 ];
-
