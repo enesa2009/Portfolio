@@ -4,27 +4,13 @@ export const SKILL_GROUPS = [
     id: 'programming',
     title: 'Programming & Development',
     caption: 'Languages and frameworks used to build applications and interactive experiences.',
-    items: [
-      'Python',
-      'Java',
-      'JavaScript',
-      'HTML',
-      'CSS',
-      'Flask',
-    ],
+    items: ['Python', 'Java', 'JavaScript', 'HTML', 'CSS', 'Flask'],
   },
   {
     id: 'data',
     title: 'Data & Technology',
     caption: 'Tools and technologies for data processing, application development and version control.',
-    items: [
-      'Pandas',
-      'NumPy',
-      'SQLite',
-      'SQLAlchemy',
-      'GitHub',
-      'VS Code',
-    ],
+    items: ['Pandas', 'NumPy', 'SQLite', 'SQLAlchemy', 'GitHub', 'VS Code'],
   },
   {
     id: 'emerging',
@@ -137,5 +123,156 @@ export const STUDIO_PROOF = [
     title: 'GSK ConnectWell',
     summary:
       'Collaborated on a youth wellbeing-focused project, exploring how technology and data could support users.',
+  },
+];
+
+// ABOUT SECTION
+
+export const EDUCATION_ITEMS = [
+  {
+    id: 'ucl-academy',
+    institution: 'The UCL Academy',
+    period: 'Sixth Form',
+    qualification: 'A-levels',
+    highlight: 'Predicted AAB',
+    details: [
+      'Computer Science (OCR)',
+      'Mathematics (Edexcel)',
+      'Physics (OCR)',
+    ],
+  },
+  {
+    id: 'gcse',
+    institution: 'The UCL Academy',
+    period: 'Secondary Education',
+    qualification: 'GCSEs',
+    highlight: '10 GCSEs · Average Grade 7',
+    details: [
+      'Developed foundations across mathematics, sciences and humanities.',
+      'Built an interest in problem-solving, technology and analytical thinking.',
+    ],
+  },
+];
+
+export const CREDENTIALS = [
+  {
+    id: 'senior-maths-challenge',
+    issuer: 'UK Mathematics Trust',
+    title: 'Senior Mathematical Challenge — Silver Award',
+    detail:
+      'Recognised for mathematical problem-solving and logical reasoning.',
+  },
+  {
+    id: 'ai-engineering-society',
+    issuer: 'The UCL Academy',
+    title: 'AI & Engineering Society President',
+    detail:
+      'Lead and organise a student society exploring artificial intelligence, engineering and technology.',
+  },
+  {
+    id: 'student-leadership',
+    issuer: 'The UCL Academy',
+    title: 'Head Student',
+    detail:
+      'Represent students and contribute to school events, communication and leadership activities.',
+  },
+];
+
+// PROJECT MOCKUPS
+
+export type ProjectMockupType =
+  | 'datalens'
+  | 'focusflow'
+  | 'venue-valet'
+  | 'study-room'
+  | 'agrismart';
+
+export type FocusFlowTask = {
+  id: string;
+  title: string;
+  subject: string;
+  slot: string;
+  completed: boolean;
+};
+
+export const FOCUSFLOW_INITIAL_TASKS: FocusFlowTask[] = [
+  {
+    id: 'task-1',
+    title: 'Review algorithms and complexity',
+    subject: 'Computer Science',
+    slot: '16:00',
+    completed: true,
+  },
+  {
+    id: 'task-2',
+    title: 'Practise integration questions',
+    subject: 'Mathematics',
+    slot: '16:45',
+    completed: false,
+  },
+  {
+    id: 'task-3',
+    title: 'Revise electric fields',
+    subject: 'Physics',
+    slot: '17:30',
+    completed: false,
+  },
+];
+
+export const FOCUSFLOW_CARDS = [
+  {
+    subject: 'Computer Science',
+    prompt: 'What is the purpose of a base case in recursion?',
+    answer:
+      'It provides a stopping condition that prevents recursive calls from continuing indefinitely.',
+  },
+  {
+    subject: 'Mathematics',
+    prompt: 'What is the derivative of sin(x)?',
+    answer: 'cos(x)',
+  },
+  {
+    subject: 'Physics',
+    prompt: 'What is the SI unit of electric potential difference?',
+    answer: 'The volt (V).',
+  },
+];
+
+export const DATALENS_DATASETS = [
+  {
+    id: 'sales',
+    name: 'Sales',
+    fileName: 'sales_data.csv',
+    unit: '',
+    metricLabel: 'Revenue',
+    sampleQuestion: 'How does revenue change across the sample period?',
+    sampleAnswer:
+      'The sample shows an overall upward trend across the selected periods.',
+    rows: [
+      { label: 'Jan', value: 42, secondary: 32 },
+      { label: 'Feb', value: 55, secondary: 39 },
+      { label: 'Mar', value: 48, secondary: 42 },
+      { label: 'Apr', value: 68, secondary: 50 },
+      { label: 'May', value: 74, secondary: 58 },
+      { label: 'Jun', value: 86, secondary: 63 },
+    ],
+  },
+  {
+    id: 'wellbeing',
+    name: 'Wellbeing',
+    fileName: 'wellbeing_data.csv',
+    unit: '%',
+    metricLabel: 'Engagement',
+    sampleQuestion: 'Which period has the highest engagement?',
+    sampleAnswer:
+      'The sample data shows engagement increasing towards the end of the period.',
+    rows: [
+      { label: 'Mon', value: 52, secondary: 44 },
+      { label: 'Tue', value: 61, secondary: 48 },
+      { label: 'Wed', value: 58, secondary: 51 },
+      { label: 'Thu', value: 72, secondary: 60 },
+      { label: 'Fri', value: 81, secondary: 66 },
+      { label: 'Sat', value: 88, secondary: 72 },
+    ],
   },
 ];
