@@ -325,3 +325,132 @@ export const EXPERIENCES: ExperienceItem[] = [
     ],
   },
 ];
+
+
+export type ProjectCategory = 'All' | 'Data & AI' | 'Web Apps';
+
+export type ProjectItem = {
+  id: string;
+  category: Exclude<ProjectCategory, 'All'>;
+  status: string;
+  title: string;
+  subtitle: string;
+  mockupType: ProjectMockupType;
+  description: string;
+  features: string[];
+  technologies: string[];
+  githubUrl?: string;
+  featured: boolean;
+  caseStudy: {
+    challenge: string;
+    approach: string;
+    learning: string;
+  };
+};
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'focusflow',
+    category: 'Web Apps',
+    status: 'In Development',
+    title: 'FocusFlow',
+    subtitle: 'Student Revision & Productivity Platform',
+    mockupType: 'focusflow',
+    description:
+      'A revision platform designed to help students organise their workload, manage tasks and make revision more structured.',
+    features: [
+      'Task management and revision planning',
+      'Interactive flashcards and notes',
+      'Personalised revision timetable',
+      'Progress tracking',
+    ],
+    technologies: ['Python', 'Flask', 'SQLite', 'HTML', 'CSS', 'JavaScript'],
+    featured: true,
+    caseStudy: {
+      challenge:
+        'Students can struggle to organise revision and manage competing academic priorities.',
+      approach:
+        'Developing a full-stack revision platform with task management, notes, flashcards and timetable features.',
+      learning:
+        'Developed practical experience with Flask, databases, application architecture and user-focused design.',
+    },
+  },
+  {
+    id: 'datalens',
+    category: 'Data & AI',
+    status: 'Built',
+    title: 'DataLens',
+    subtitle: 'Interactive Data Analytics Dashboard',
+    mockupType: 'datalens',
+    description:
+      'An interactive analytics dashboard that allows users to explore CSV datasets and understand patterns through visualisations.',
+    features: [
+      'CSV data processing',
+      'Interactive charts and visualisations',
+      'Dataset exploration',
+      'Data summaries',
+    ],
+    technologies: ['Python', 'Flask', 'Pandas', 'JavaScript', 'HTML', 'CSS'],
+    githubUrl: 'https://github.com/enesa2009/DataLens',
+    featured: true,
+    caseStudy: {
+      challenge:
+        'Raw datasets can be difficult to interpret without clear visual representations.',
+      approach:
+        'Built an interactive dashboard to process CSV data and present information through charts and summaries.',
+      learning:
+        'Strengthened skills in data processing, visualisation and connecting frontend interfaces to Python applications.',
+    },
+  },
+  {
+    id: 'venue-valet',
+    category: 'Web Apps',
+    status: 'Project',
+    title: 'Venue Valet',
+    subtitle: 'Hospitality & Booking Experience',
+    mockupType: 'venue-valet',
+    description:
+      'A web development project exploring a clear and responsive digital experience for hospitality and guest arrivals.',
+    features: [
+      'Responsive interface',
+      'Booking-focused user experience',
+      'Structured page layouts',
+    ],
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    featured: false,
+    caseStudy: {
+      challenge:
+        'Creating a clear digital experience for users navigating a hospitality service.',
+      approach:
+        'Explored responsive layouts and a straightforward interface for booking-related interactions.',
+      learning:
+        'Developed frontend design and responsive web development skills.',
+    },
+  },
+  {
+    id: 'agrismart-ai',
+    category: 'Data & AI',
+    status: 'Concept',
+    title: 'AgriSmart AI',
+    subtitle: 'AI & Sustainable Agriculture Concept',
+    mockupType: 'agrismart',
+    description:
+      'An AI-driven agriculture concept exploring how data and intelligent recommendations could support more informed irrigation decisions.',
+    features: [
+      'Agricultural data visualisation',
+      'Interactive monitoring interface',
+      'AI recommendation concept',
+    ],
+    technologies: ['JavaScript', 'AI Concepts', 'Data Visualisation'],
+    featured: false,
+    caseStudy: {
+      challenge:
+        'Agricultural resource management involves decisions that can benefit from better access to data.',
+      approach:
+        'Explored an interactive concept showing how monitoring information could inform irrigation recommendations.',
+      learning:
+        'Explored the relationship between data, AI concepts and practical problem-solving.',
+    },
+  },
+];
+
